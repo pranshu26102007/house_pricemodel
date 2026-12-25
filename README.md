@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# house_pricemodel
-=======
 # Haven — House Price Prediction App
 
 A complete React + FastAPI application using your uploaded `mymodel.pkl` file.
@@ -71,4 +68,3 @@ The model file provided is a scikit-learn `LinearRegression` estimator with four
 - The pickle file must come from a trusted source. Pickle loading can execute code.
 - The provided model was serialized with scikit-learn 1.6.1, so the requirements pin that version for compatibility.
 - If the model was trained with preprocessing or a feature transformer outside this saved estimator, that preprocessing must also be included before prediction. This app assumes the uploaded file is the complete fitted estimator.
->>>>>>> d609e5d (Initial project commit)
